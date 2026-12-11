@@ -6,7 +6,7 @@
 
 **Quiet, lightweight desktop software built to stay out of your way.**
 
-[Website](https://lanepull.github.io/) · [Download v1.0.0](https://github.com/lanepull/lanepull/releases/latest) · [Main Repository](https://github.com/lanepull/lanepull) · [Sponsor Maintainer](https://github.com/sponsors/aisyalfawwaz)
+[Website](https://lanepull.github.io/) · [Download v1.1.0](https://github.com/lanepull/lanepull/releases/latest) · [Main Repository](https://github.com/lanepull/lanepull) · [Sponsor Maintainer](https://github.com/sponsors/aisyalfawwaz)
 
 </div>
 

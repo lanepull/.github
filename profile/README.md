@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="../assets/lanepull-logo.svg" width="84" height="84" alt="Lanepull Logo" />
+<img src="https://raw.githubusercontent.com/lanepull/.github/main/assets/lanepull-logo.svg" width="84" height="84" alt="Lanepull Logo" />
 
 # Lanepull
 
